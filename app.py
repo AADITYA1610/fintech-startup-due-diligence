@@ -546,6 +546,19 @@ def display_sidebar() -> None:
             icon="➕",
         )
 
+        st.page_link(
+            "pages/2_Startup_Analysis.py",
+            label="Startup Analysis",
+            icon="📊",
+        )
+
+        st.page_link(
+            "pages/3_AI_Assistant.py",
+            label="AI Assistant",
+            icon="🤖",
+        )
+
+
         st.divider()
 
         st.markdown(
