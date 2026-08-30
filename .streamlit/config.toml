@@ -1,0 +1,21 @@
+[theme]
+
+# ============================================================
+# STARTUPIQ — CHARCOAL + ORANGE THEME
+# ============================================================
+
+# Main application background
+backgroundColor = "#0B0F14"
+
+# Sidebar + Streamlit secondary surfaces
+# Darker orange so white text remains clearly visible
+secondaryBackgroundColor = "#D97706"
+
+# Main application text
+textColor = "#F8FAFC"
+
+# StartupIQ brand accent
+primaryColor = "#FF9D2E"
+
+# Clean modern font
+font = "sans serif"
